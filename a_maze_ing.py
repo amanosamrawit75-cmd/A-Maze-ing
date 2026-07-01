@@ -15,7 +15,9 @@ class ApplicationError(RuntimeError):
     """Application-level error."""
 
 
-def run_pipeline(generator: MazeGenerator, config: MazeConfig) -> Tuple[List[List[int]], str]:
+def run_pipeline(
+    generator: MazeGenerator, config: MazeConfig
+) -> Tuple[List[List[int]], str]:
     grid = generator.generate()
 
     warning = generator.get_warning()
